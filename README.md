@@ -1,6 +1,6 @@
 ## Project info
 
-**URL**: https://lovab
+**URL**: https://lo
 
 ## How can I edit this code?
 
