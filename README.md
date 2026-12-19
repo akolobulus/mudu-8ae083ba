@@ -1,6 +1,6 @@
 ## Project info
 
-**URL**: https:
+**URL**: http
 
 ## How can I edit this code?
 
