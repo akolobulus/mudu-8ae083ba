@@ -1,6 +1,6 @@
 ## Project info
 
-**URL**: https://lovable.dev/projects/REPL
+**URL**: https://lovable.dev/projects/RE
 
 ## How can I edit this code?
 
