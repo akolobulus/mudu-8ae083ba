@@ -1,6 +1,6 @@
 ## Project info
 
-There are several ways of
+There are several ways
 
 **Use Lovable**
 
