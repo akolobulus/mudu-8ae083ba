@@ -1,6 +1,6 @@
 ## Project info
 
-There are several ways of editing your applic
+There are several ways of editing your appl
 
 **Use Lovable**
 
