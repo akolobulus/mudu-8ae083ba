@@ -1,6 +1,6 @@
 ## Project info
 
-## How can I edit th
+## How can I edit
 
 There are several ways of editing your application.
 
