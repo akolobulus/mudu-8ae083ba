@@ -1,6 +1,6 @@
 ## Project info
 
-There are several ways of editing your
+There are several ways of editing yo
 
 **Use Lovable**
 
