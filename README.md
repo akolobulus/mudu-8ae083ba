@@ -1,6 +1,6 @@
 ## Project info
 
-## How can I edit this code?
+## How can I edit this cod
 
 There are several ways of editing your application.
 
