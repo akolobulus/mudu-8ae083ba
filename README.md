@@ -1,6 +1,5 @@
 ## Project info
-
-Simply (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+ (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
 Changes made via Lovable will be committed automatically to this repo.
 
