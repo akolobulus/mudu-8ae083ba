@@ -2,7 +2,7 @@
 
 There are several ways
 
-**Use Lova
+**Use Lo
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
