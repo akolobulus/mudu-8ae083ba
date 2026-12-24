@@ -1,6 +1,6 @@
 ## Project info
 
-There are se
+There are
 
 Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
 
