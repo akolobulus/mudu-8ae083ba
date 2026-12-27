@@ -1,5 +1,5 @@
 ## Project info
- (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and star
+ (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) an
 
 Changes made via Lovable will be committed automatically to this repo.
 
