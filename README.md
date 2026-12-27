@@ -1,5 +1,5 @@
 ## Project info
- (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start promp
+ (https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and star
 
 Changes made via Lovable will be committed automatically to this repo.
 
