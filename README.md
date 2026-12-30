@@ -1,5 +1,5 @@
 
-Changes made via Lovable will be commi
+Changes made via Lovable will be 
 
 **Use your preferred IDE**
 
