@@ -1,5 +1,5 @@
 
-Changes made via Lovable will be committed automatically to this
+Changes made via Lovable will be committed automatically
 
 **Use your preferred IDE**
 
