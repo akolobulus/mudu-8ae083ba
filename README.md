@@ -1,5 +1,5 @@
 
-Changes made via Lovable will be committe
+Changes made via Lovable will be commi
 
 **Use your preferred IDE**
 
