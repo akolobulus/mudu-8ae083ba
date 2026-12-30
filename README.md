@@ -1,5 +1,5 @@
 
-Changes made via Lovable
+Changes made via
 
 **Use your preferred IDE**
 
