@@ -1,5 +1,5 @@
 
-Changes made via Lovable will be 
+Changes made via Lovable
 
 **Use your preferred IDE**
 
