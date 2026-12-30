@@ -1,5 +1,5 @@
 
-Changes made via Lovable will be committed automatically to this repo.
+Changes made via Lovable will be committed automatically to this
 
 **Use your preferred IDE**
 
