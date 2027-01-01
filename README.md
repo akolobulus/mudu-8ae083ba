@@ -1,4 +1,4 @@
-**Use your pr
+**Use your
 
 If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
 
